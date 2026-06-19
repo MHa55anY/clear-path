@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "baseUrl": "."
+  },
+  "ts-node": {
+    "require": [
+      "./src/scripts/register-env.ts",
+      "tsconfig-paths/register"
+    ]
+  },
+  "include": ["src/scripts/**/*.ts", "src/**/*.ts"],
+  "exclude": ["node_modules", "src/app", "src/components"]
+}
